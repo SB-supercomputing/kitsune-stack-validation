@@ -1,0 +1,33 @@
+# Compiled executables
+/bin/
+*.o
+*.mod
+*.smod
+*.so
+*.a
+
+# Validation results
+/results/
+*.log
+*.out
+*.err
+
+# Generated scientific datasets
+*.h5
+*.hdf5
+*.nc
+
+# Build artifacts
+/build/
+CMakeCache.txt
+CMakeFiles/
+
+# Archives
+*.tar.gz
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
